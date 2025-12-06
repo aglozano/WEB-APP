@@ -2,7 +2,7 @@
 
 const {Model, DataTypes} = require('sequelize');
 
-// Definition of the Quiz model:
+// Definition of the Post model:
 module.exports = (sequelize) => {
     class Post extends Model {
     }
